@@ -3,7 +3,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		
-		     // Tah-da
+		     // Hakuna matata
 
              System.out.println("Hellow World");
              System.out.println("This is BIT504 Assessment2 Task9");
